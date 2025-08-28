@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.container{
+    align-items:center;
+    padding-top:100px;
+    display:flex;
+    color:white;
+    justify-content:center;
+    flex-direction:column;
+
+}
+
+.state{
+    border:3px solid rgb(82, 56, 108);
+    border-radius:20px;
+    display:flex;
+    width:40vw;
+    justify-content: space-around;
+    height:140px;
+    align-items: center;;
+}
+
+
+
+.stats{
+    height:50px;
+    padding:20px 20px;
+    font-size:30px;
+    border:solid 3px rgb(59, 92, 119);
+    border-radius:60px;
+    background-color:rgb(73, 153, 218);
+  
+}
+
+.add{
+    margin:40px;
+    border-radius:20px;
+    display:flex;
+    width:40vw;
+    justify-content: space-around;
+    height:140px;
+    align-items: center;;
+}
+
+.adding{
+    width:500px;
+    height:40px;
+    background-color:rgb(13, 13, 48);
+    border:3px solid  rgb(82, 56, 108);
+    border-radius:10px;
+    color:white;
+    font-size:20px;
+}
+
+.addsign{
+      border:3px solid rgb(82, 56, 108);
+      width:40px;
+      height:40px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:30px;
+      border-radius: 25px;
+      background-color:rgb(73, 153, 218);
+}
+
+.addsign:hover{
+    background-color: white;
+    color:rgb(82, 56, 108);
+    cursor:pointer;
+}
+
+.addsign:click{
+    background-color: rgb(19, 83, 89);
+}
+
+#progress{
+    margin:10px;
+     width:400px;
+    
+}
+
+.taskItem{
+    display:flex;
+    justify-content:space-between;
+    align-content:center;
+    align-items:center;
+    width:500px;
+    font-size:20px;
+    border:3px solid rgb(130, 70, 130);
+    height:40px;
+    border-radius:210px;
+}
+
+.binimg,.editimg{
+    
+    width:20px;
+}
+.binimg:hover,.editimg:hover{
+    cursor:pointer;
+}
